@@ -1,0 +1,20 @@
+{
+  "name": "dotmap",
+  "package": "dotmap",
+  "version": "1.0.0",
+  "title": "مكتبة dotmap — مكتبة dotmap للغة APL للغة APL",
+  "description": "مكتبة dotmap للغة APL. كلمات عربية للغة APL تلف حزمة dotmap.",
+  "entry": "dotmap_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dotmap"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dotmap"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dotmap"
+}
