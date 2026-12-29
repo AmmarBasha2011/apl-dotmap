@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة dotmap للغة APL
 
 مكتبة dotmap للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `dotmap`.
